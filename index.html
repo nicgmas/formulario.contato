@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Contato</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-envelope"></i> 𝕮𝖔𝖓𝖙𝖆𝖙𝖔</h1>
+            <h3>𝔈𝔫𝔱𝔯𝔢 𝔢𝔪 𝔠𝔬𝔫𝔱𝔞𝔱𝔬 𝔠𝔬𝔫𝔬𝔰𝔠𝔬</h3>
+        </header>
+
+        <form id="contactForm" class="form">
+            <div class="form-control">
+                <label for="name"><i class="fas fa-user"></i>𝕹𝖔𝖒𝖊 𝕮𝖔𝖒𝖕𝖑𝖊𝖙𝖔</label>
+                <input type="text" id="name" name="name" required>
+                <small class="error">Nome é obrigatório</small>
+            </div>
+
+            <div class="form-control">
+                <label for="email"><i class="fas fa-envelope"></i>𝕰-𝖒𝖆𝖎𝖑</label>
+                <input type="email" id="email" name="email" required>
+                <small class="error">Email válido é obrigatório</small>
+            </div>
+
+            <div class="form-control">
+                <label for="subject"><i class="fas fa-edit"></i>𝕬𝖘𝖘𝖚𝖓𝖙𝖔</label>
+                <input type="text" id="subject" name="subject" required>
+                <small class="error">Assunto é obrigatório</small>
+            </div>
+
+            <div class="form-control">
+                <label for="message"><i class="fas fa-comment"></i>𝕸𝖊𝖓𝖘𝖆𝖌𝖊𝖒</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <small class="error">Mensagem é obrigatória</small>
+            </div>
+
+            <button type="submit" class="form-button"><i class="fas fa-paper-plane"></i></button>
+        </form>
+
+        <div id="successMessage" class="successMessage">
+            <i class="fas fa-check-circle"></i>
+            <small class="mensagem-sucesso">𝕸𝖊𝖓𝖘𝖆𝖌𝖊𝖒 𝖊𝖓𝖛𝖎𝖆𝖉𝖆 𝖈𝖔𝖒 𝖘𝖚𝖈𝖑𝖊𝖘𝖘𝖔! 𝕺𝖇𝖗𝖎𝖌𝖆𝖉𝖆 𝖕𝖊𝖑𝖔 𝖈𝖔𝖓𝖙𝖆𝖙𝖔</small>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
